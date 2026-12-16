@@ -3,13 +3,18 @@
 Every image in this folder is from **MegaMek** 0.51.00.1, its `data/images`
 folder, by **The MegaMek Team**: https://megamek.org
 
+The icon list `units/mekset.txt`, the unit pictures in files of their own under
+`units/` (redrawn or added since that release) and `camo/Mercs/Cheetahs.png` are
+from its data repository as of December 14, 2026
+(https://github.com/MegaMek/mm-data, commit 8c51d57221).
+
 ## Which license covers what
 
 | Source | License | Notice |
 | --- | --- | --- |
 | MegaMek Data, The MegaMek Team | CC BY-NC-SA 4.0 | `LICENSE-megamek-data.txt`, MegaMek's own `LICENSE.assets`, copied unchanged |
 
-Every file in this folder is from that one source: "MegaMek Data (C) 2025 by
+Every file in this folder is from that one source: "MegaMek Data (C) 2025-2026 by
 The MegaMek Team is licensed under CC BY-NC-SA 4.0"
 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
